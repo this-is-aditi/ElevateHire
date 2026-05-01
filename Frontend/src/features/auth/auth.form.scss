@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, rgba(70, 70, 255, 0.18), transparent 35%),
+              linear-gradient(180deg, #121212 0%, #0b0b0d 100%);
+  color: #f5f7ff;
+  padding: 24px;
+}
+
+.form-container {
+  width: min(420px, 100%);
+  padding: 40px 32px;
+  border-radius: 24px;
+  background: rgba(18, 18, 18, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 68px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(16px);
+}
+
+.form-container h1 {
+  font-size: 2.4rem;
+  margin-bottom: 28px;
+  letter-spacing: -0.04em;
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 0.95rem;
+  color: #adb4d0;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f5f7ff;
+  font-size: 1rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.input-group input::placeholder {
+  color: rgba(245, 247, 255, 0.55);
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: rgba(110, 160, 255, 0.9);
+  box-shadow: 0 0 0 4px rgba(110, 160, 255, 0.12);
+}
+
+.button-primary-button {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #5b8bff, #3f5cff);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.button-primary-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(63, 92, 255, 0.25);
+  opacity: 0.98;
+}
+
+.button-primary-button:active {
+  transform: translateY(0);
+}
+.form-container p {
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: #b8c1d4;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .form-container {
+    padding: 28px 20px;
+  }
+
+  .form-container h1 {
+    font-size: 2rem;
+  }
+}
